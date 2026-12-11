@@ -70,9 +70,6 @@ When a new version is out, the version button in the app lights up. Click it to 
 Windows Settings → Apps → Installed apps → Maraketh Bazaar → Uninstall, or run the installer again and choose Uninstall.
 It asks whether to also delete your settings and progress (in `%APPDATA%\Maraketh Bazaar`); by default they're kept.
 
-## Questions or bugs?
-Message **kureamono** on Discord. You'll also find the name in the app, at the bottom of the sidebar.
-
 ## Fair play
 The app doesn't read or change the game's memory or files. It only reads the game's log file and items you copy:
 pressing the price check key copies the hovered item once. Each key press does one thing, and nothing is automated.

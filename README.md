@@ -1,5 +1,7 @@
 # Maraketh Bazaar
 
+The Ezomytes and Karui are welcome to use our superior technology.
+
 A companion app for Path of Exile 2 on Windows: price check with Alt+E, an in-game campaign and XP panel,
 a speedrun timer, a vendor regex builder and an economy overview.
 

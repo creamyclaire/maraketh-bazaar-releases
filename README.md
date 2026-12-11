@@ -1,6 +1,12 @@
+<div align="center">
+
+<img src="logo.png" width="220" alt="Maraketh Bazaar logo">
+
 # Maraketh Bazaar
 
 *The Ezomytes and Karui are welcome to use our superior technology.*
+
+</div>
 
 A free companion app for **Path of Exile 2** on Windows. Check prices without leaving the game, follow the campaign,
 time your runs, build search patterns and watch the market.

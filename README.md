@@ -49,6 +49,7 @@ time your runs, build search patterns and watch the market.
 ### Home
 - Your character, this play session, campaign and XP at a glance.
 - The week's biggest market movers.
+- **Popular Yappers:** Path of Exile 2 creators, with links to their YouTube and Twitch channels.
 - News from around Wraeclast, reported with great seriousness.
 
 *Still being built: War Board and Map Tracker.*
@@ -68,6 +69,9 @@ When a new version is out, the version button in the app lights up. Click it to 
 ## Uninstall
 Windows Settings → Apps → Installed apps → Maraketh Bazaar → Uninstall, or run the installer again and choose Uninstall.
 It asks whether to also delete your settings and progress (in `%APPDATA%\Maraketh Bazaar`); by default they're kept.
+
+## Questions or bugs?
+Message **kureamono** on Discord. You'll also find the name in the app, at the bottom of the sidebar.
 
 ## Fair play
 The app doesn't read or change the game's memory or files. It only reads the game's log file and items you copy:
